@@ -1,15 +1,19 @@
 # Samuel-David Nayreau — Portfolio
 
-**Live:** https://portfolio-pi-eight-ejm55zeswe.vercel.app
+**Live:** https://samuel-david-nayreau.vercel.app
 
-Deployed to Vercel as a *claimable* deployment (created without an account).
-Claim it into a Vercel account to keep it permanently and to add a custom
-domain. If a custom domain is added, update every absolute URL in the
-`<head>` of `index.html` — canonical, og:url, og:image, twitter:image, and
-the JSON-LD `url`/`image` — then redeploy, or link previews will point at the
-old address.
+**Repo:** https://github.com/snayreau/Samuel-David-Nayreau-
 
-Redeploy with `npx vercel deploy --prod` (add `--temporary` while unclaimed).
+Vercel is connected to this GitHub repo, so **pushing to `main` deploys
+automatically** — no CLI or manual deploy step.
+
+```
+git add -A && git commit -m "your message" && git push
+```
+
+If a custom domain is added later, update every absolute URL in the `<head>`
+of `index.html` — canonical, og:url, og:image, twitter:image, and the JSON-LD
+`url`/`image` — then push, or link previews will point at the old address.
 
 A multi-page portfolio with a draggable WebGL globe: brand-colored arcs fly
 from Monrovia to the headquarters of every organization Sam has worked with.
